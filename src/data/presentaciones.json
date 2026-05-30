@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "titulo": "Modelo de Urnas de Pólya",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Ramificación",
+    "pdfUrl": "/pdfs/ModeloUrnasPoyla.pdf"
+  },
+  {
+    "id": 2,
+    "titulo": "Procesos de Recompensa de Renovación",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Renovación",
+    "pdfUrl": "/pdfs/Procesos_de_recompensa_de_renovacion (4).pdf"
+  },
+  {
+    "id": 3,
+    "titulo": "Desigualdades de Doob",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Martingalas",
+    "pdfUrl": "/pdfs/Landaverde Mora Pedro Iván.pdf"
+  },
+  {
+    "id": 4,
+    "titulo": "Puente Browniano",
+    "autor": "Arath Yahir Montero Hernández",
+    "fecha": "2026-05-19",
+    "category": "Movimiento Browniano",
+    "pdfUrl": "/pdfs/puente_browniano.pdf"
+  },
+  {
+    "id": 5,
+    "titulo": "Proceso de Poisson",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Procesos de Poisson",
+    "pdfUrl": "/"
+  },
+  {
+    "id": 6,
+    "titulo": "Paro Óptimo y Envolvente de Snell",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Martingalas",
+    "pdfUrl": "/pdfs/Paro Óptimo y Envolvente de Snell.pdf"
+  },
+  {
+    "id": 7,
+    "titulo": "Procesos de Renovación",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Renovación",
+    "pdfUrl": "/pdfs/Procesos de REnovacion.pdf"
+  },
+  {
+    "id": 8,
+    "titulo": "Medida Generada por Funciones de Distribución",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Fundamentos",
+    "pdfUrl": "/pdfs/funciones de distribucion.pdf"
+  },
+  {
+    "id": 9,
+    "titulo": "Área de Lévy",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Movimiento Browniano",
+    "pdfUrl": "/pdfs/levy.pdf"
+  },
+  {
+    "id": 10,
+    "titulo": "Procesos de Galton-Watson y Extinción",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Ramificación",
+    "pdfUrl": "/pdfs/Galton_Watson_y_Extinción.pdf"
+  },
+  {
+    "id": 11,
+    "titulo": "Redes de Colas de Jackson",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Teoría de Colas",
+    "pdfUrl": "/pdfs/redes de colas.pdf"
+  },
+  {
+    "id": 12,
+    "titulo": "Modelo SIR Estocástico (Epidemiología)",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Procesos Epidemiológicos",
+    "pdfUrl": "/pdfs/Modelo_SIR_Estocastico.pdf"
+  },
+  {
+    "id": 13,
+    "titulo": "Caminatas Aleatorias Auto-evitantes (SAW)",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Cadenas de Markov",
+    "pdfUrl": "/pdfs/Caminatas_Auto_Evitantes.pdf"
+  },
+  {
+    "id": 14,
+    "titulo": "Ruina del Jugador",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Cadenas de Markov",
+    "pdfUrl": "/pdfs/Ruina_del_Jugador.pdf"
+  },
+  {
+    "id": 15,
+    "titulo": "Proceso de Poisson Compuesto",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Procesos de Poisson",
+    "pdfUrl": "/pdfs/Proceso de Poisson Compuesto_GonzálezReyes (1).pdf"
+  },
+  {
+    "id": 16,
+    "titulo": "Algoritmo de Metropolis",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Cadenas de Markov",
+    "pdfUrl": "/pdfs/Algoritmo_Metropolis.pdf"
+  },
+  {
+    "id": 17,
+    "titulo": "H Transformada",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Fundamentos",
+    "pdfUrl": "/pdfs/H_Transformada.pdf"
+  },
+  {
+    "id": 18,
+    "titulo": "Generador Infinitesimal en Tiempo Continuo",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Fundamentos",
+    "pdfUrl": "/pdfs/generador en tiempo continuo.pdf"
+  },
+  {
+    "id": 19,
+    "titulo": "Teorema de Límite Central para Cadenas de Markov",
+    "autor": "Daniel Luna",
+    "fecha": "2026-05-19",
+    "category": "Martingalas",
+    "pdfUrl": "/pdfs/Teorema de limte central_Daniel Luna.pdf"
+  },
+  {
+    "id": 20,
+    "titulo": "Teorema de Donsker",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Movimiento Browniano",
+    "pdfUrl": "/pdfs/Dunsker.pdf"
+  },
+  {
+    "id": 21,
+    "titulo": "Propiedades del Movimiento Browniano",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Movimiento Browniano",
+    "pdfUrl": "/pdfs/propiedades del movimiento browniano.pdf"
+  },
+  {
+    "id": 22,
+    "titulo": "Integral Estocástica Discreta",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Movimiento Browniano",
+    "pdfUrl": "/pdfs/integral estocastica.pdf"
+  },
+  {
+    "id": 23,
+    "titulo": "Lema de Borel-Cantelli",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Martingalas",
+    "pdfUrl": "/pdfs/LemaBorel_Cantelli_ProcesosEstocásticos.pdf"
+  },
+  {
+    "id": 24,
+    "titulo": "Procesos de Poisson Puntuales",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Procesos de Poisson",
+    "pdfUrl": "/pdfs/poisson puntual.pdf"
+  },
+  {
+    "id": 25,
+    "titulo": "Teoría de Colas (Sistemas de Espera)",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Teoría de Colas",
+    "pdfUrl": "/pdfs/teoria de colas.pdf"
+  },
+  {
+    "id": 26,
+    "titulo": "Procesos de Cox (Poisson Doblemente Estocástico)",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Procesos de Poisson",
+    "pdfUrl": "/pdfs/procesos de cox.pdf"
+  },
+  {
+    "id": 27,
+    "titulo": "Procesos de Ramificación",
+    "autor": "Autor Pendiente",
+    "fecha": "2026-05-19",
+    "category": "Ramificación",
+    "pdfUrl": "/pdfs/Procesos_Ramificacion.pdf"
+  }
+]
